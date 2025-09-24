@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Receitas com Manga</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff5e0;
+      color: #aa0000;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: linear-gradient(90deg, #ffcc00, #ff3300);
+      padding: 20px;
+      color: white;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    .recipes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .card {
+      background: #fff;
+      border: 3px solid #ffcc00;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+    .card h2 {
+      margin: 0;
+      color: #ff3300;
+    }
+    footer {
+      background: #ff3300;
+      color: white;
+      padding: 10px;
+      text-align: center;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Receitas Deliciosas com Manga</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="gallery.html">Galeria</a>
+      <a href="recipes.html">Receitas</a>
+      <a href="about.html">Sobre</a>
+      <a href="contact.html">Contato</a>
+    </nav>
+  </header>
+
+  <section class="recipes">
+    <div class="card">
+      <img src="smothies.jpg" alt="Smoothie de Manga">
+      <h2>Smoothie Refrescante</h2>
+      <p>Uma mistura cremosa de manga, iogurte e mel, perfeita para os dias quentes.</p>
+    </div>
+    <div class="card">
+      <img src="alphonso.jpg" alt="Salada com Manga">
+      <h2>Salada Tropical</h2>
+      <p>Combinação leve de manga Alphonso, folhas verdes, limão e castanhas.</p>
+    </div>
+    <div class="card">
+      <img src="palmer.jpg" alt="Sobremesa com Manga">
+      <h2>Sorvete de Manga</h2>
+      <p>Sobremesa gelada feita com manga Palmer batida e congelada, simples e saborosa.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>🍋 Site das Mangas - 2025</p>
+  </footer>
+</body>
+</html>
